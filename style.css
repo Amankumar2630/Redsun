@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial;
+  box-sizing: border-box;
+}
+
+body {
+  background: #111;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #000;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: red;
+}
+
+.home {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.home h2 {
+  font-size: 50px;
+  animation: fadeIn 2s ease-in;
+}
+
+.home p {
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px 20px;
+  background: red;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.about {
+  padding: 60px;
+  text-align: center;
+}
+
+.services {
+  padding: 60px;
+  text-align: center;
+}
+
+.card {
+  background: #222;
+  margin: 20px;
+  padding: 20px;
+  display: inline-block;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.1);
+  background: red;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
